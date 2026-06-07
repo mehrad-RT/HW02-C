@@ -1,4 +1,4 @@
 .env
 __pycache__/
 *.pyc
-.venv_hw03/
+.venv

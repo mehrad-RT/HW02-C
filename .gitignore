@@ -1,4 +1,7 @@
-.env
+venv/
+.venv_hw03/
 __pycache__/
 *.pyc
-.venv
+.env
+.DS_Store
+outputs/
